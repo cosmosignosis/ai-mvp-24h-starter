@@ -29,7 +29,7 @@ async def stream_llm(req: ChatRequest):
     async with httpx.AsyncClient(timeout=30.0) as client:
         async with client.stream(
             "POST",
-            "https://openai.com",
+            "https://api.openai.com/v1/chat/completions",
             headers=headers,
             json=payload,
         ) as r:
